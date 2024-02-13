@@ -1,0 +1,1 @@
+Welcome to the -WALLPAPER-CUSTOM-PEMANDANGAN-KOTA- wiki!
